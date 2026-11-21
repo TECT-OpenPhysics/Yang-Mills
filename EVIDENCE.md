@@ -15,6 +15,7 @@ These documents contain project-written derivations, not just summaries. They in
 | [Ward orientation](notes/ward-orientation.md) | Exact local score check; not an expectation or an energy. |
 | [Mixed Taylor remainder](notes/mixed-taylor-bound.md) | Signed non-identification at the same Wilson threshold; constructed comparators are not the manuscript's source. |
 | [Pre-marginal mixed Hessian](notes/pre-marginal-hessian.md) | Exact singleton, pair and retained-score split; cutoff derivatives cancel but the two-score contacts need not. |
+| [Wilson-side Taylor interval](notes/wilson-taylor-interval.md) | Explicit heat-bath, orbit-pin and Ward-variance bounds. The enclosure is conditional and cannot decide the actual source sign. |
 
 ## Reproduce the published checks
 

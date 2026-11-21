@@ -23,3 +23,10 @@ only the first- and second-order private-variable projections of the
 readout contribute to its private score packet, but the same-pivot
 regular–irregular product and the two-pivot contact can survive. This
 refines the finite test without assigning a sign to the actual source.
+
+The [Wilson-side interval](notes/wilson-taylor-interval.md) then reduced
+the full Taylor remainder to an endpoint comparison and obtained exact
+rational bounds on the same carrier. The nearest second-derivative
+estimate in Kirk's Appendix A is for a different coupling path and
+observable. The interval for the current finite comparison does not
+separate either sign.
