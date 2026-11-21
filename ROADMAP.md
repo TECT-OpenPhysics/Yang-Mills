@@ -19,6 +19,8 @@
 
 ## How the current question arose
 
+See [the chronology from project registration](HISTORY.md) and [the linked proof documents](EVIDENCE.md).
+
 - **Building the reference base.** The internal catalog began with the 50 numbered references in Jaffe and Witten's statement. A catalog entry tracks provenance; it is not a certification of a paper's theorem. Third-party PDFs are not bundled with this release.
 - **From toy models to Wilson links.** Finite projection tests exposed failures of proposed contraction arguments in specific models. Such a failure is a reason to abandon that implementation, not a no-go theorem for Yang–Mills theory. The current work keeps the original periodic four-dimensional Wilson lattice rather than enlarging a toy model.
 - **Separating conditioning from transport.** On a fixed spatial volume the choice of a base slice, the direction of a link displacement, and the choice of terminal observable are distinct parts of the calculation. Agreement of two partition functions or of their first few derivatives need not determine a normalized mixed expectation.
