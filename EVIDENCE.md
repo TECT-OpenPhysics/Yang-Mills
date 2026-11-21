@@ -14,6 +14,7 @@ These documents contain project-written derivations, not just summaries. They in
 | [Joint insertion before marginalization](evidence/pre-marginal-insertion.md) | Exact integration and recombination conditional on an identified microscopic source. |
 | [Ward orientation](notes/ward-orientation.md) | Exact local score check; not an expectation or an energy. |
 | [Mixed Taylor remainder](notes/mixed-taylor-bound.md) | Signed non-identification at the same Wilson threshold; constructed comparators are not the manuscript's source. |
+| [Pre-marginal mixed Hessian](notes/pre-marginal-hessian.md) | Exact singleton, pair and retained-score split; cutoff derivatives cancel but the two-score contacts need not. |
 
 ## Reproduce the published checks
 
@@ -24,6 +25,8 @@ The first checks rational score coefficients; the second checks finite-jet
 cancellation and sign algebra. Neither integrates the full SU(2) lattice.
 `python3 -B checks/stable_low_jet.py` checks the finite involution witness
 on all 1,296 configurations of the one-site S3 model.
+`python3 -B checks/pivot_hessian.py` checks the ownership split and
+recombined signs using exact rationals.
 
 [KirkOffBaseWard.lean](checks/KirkOffBaseWard.lean) and
 [KirkMixedTaylor.lean](checks/KirkMixedTaylor.lean) were checked with
@@ -31,3 +34,6 @@ Lean 4.32.1 and Mathlib. They check algebra and, in the first file,
 a topological limit-uniqueness step. The toolchain is not bundled.
 Historical raw logs and third-party papers are not part of this export.
 Where a derivation uses an archived result as a premise, it states it.
+
+[KirkPivotHessian.lean](checks/KirkPivotHessian.lean) cross-checks the
+two-score contact, same-pivot species products, and cutoff algebra.

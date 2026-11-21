@@ -16,3 +16,10 @@ From project registration on **14 August 2026** through **21 November 2026**. Th
 | 21 November | [Exact Ward orientation check](notes/ward-orientation.md) distinguished raw conditional histories but not a single observable expectation. The [mixed Taylor analysis](notes/mixed-taylor-bound.md) strengthened the finite boundary: with the same real exterior marginal and finite forward jets, holomorphic local completions can give equality or either sign against the same Wilson reference. This is a non-identification result, not an evaluation of Kirk's prescribed law. |
 
 The work on conditional estimates runs alongside the main renormalization question. See the [proof map](ROADMAP.md) for what a compatible final argument would still require.
+
+Also on 21 November, the [pre-marginal Hessian](notes/pre-marginal-hessian.md)
+identified which conditional moments the two-slice observable needs:
+only the first- and second-order private-variable projections of the
+readout contribute to its private score packet, but the same-pivot
+regular–irregular product and the two-pivot contact can survive. This
+refines the finite test without assigning a sign to the actual source.
