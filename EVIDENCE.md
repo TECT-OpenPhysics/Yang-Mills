@@ -16,6 +16,8 @@ These documents contain project-written derivations, not just summaries. They in
 | [Mixed Taylor remainder](notes/mixed-taylor-bound.md) | Signed non-identification at the same Wilson threshold; constructed comparators are not the manuscript's source. |
 | [Pre-marginal mixed Hessian](notes/pre-marginal-hessian.md) | Exact singleton, pair and retained-score split; cutoff derivatives cancel but the two-score contacts need not. |
 | [Wilson-side Taylor interval](notes/wilson-taylor-interval.md) | Explicit heat-bath, orbit-pin and Ward-variance bounds. The enclosure is conditional and cannot decide the actual source sign. |
+| [Reflected exterior](notes/reflected-exterior.md) | A signed single-link test, a sharp projected-error interval under stated hypotheses, and a two-link information boundary. |
+| [Microscopic Ward insertion](notes/microscopic-ward.md) | Exact parity and coupling coefficients of the bare mark. The finite-source response remains open. |
 
 ## Reproduce the published checks
 
@@ -38,3 +40,10 @@ Where a derivation uses an archived result as a premise, it states it.
 
 [KirkPivotHessian.lean](checks/KirkPivotHessian.lean) cross-checks the
 two-score contact, same-pivot species products, and cutoff algebra.
+
+Run [reflected_exterior.py](checks/reflected_exterior.py) and
+[microscopic_ward.py](checks/microscopic_ward.py) with Python 3 and
+assertions enabled. They check finite extremization, geometry and
+Haar-moment calculations. [Reflected exterior algebra](checks/KirkReflectedExterior.lean)
+and [microscopic Ward algebra](checks/KirkMicroscopicWard.lean) use Lean
+4.32.1 and Mathlib. No bundled source manuscript is needed.

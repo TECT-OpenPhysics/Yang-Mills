@@ -1,6 +1,6 @@
 # Research history
 
-From project registration on **14 August 2026** through **21 November 2026**. The dates are those of research records, not of the first archive commit or a journal publication. This is a chronological account of the full programme over that period, not a dump of every private working note. [Proof evidence](EVIDENCE.md) links to the mathematical documents accompanying the account.
+From project registration on **14 August 2026** through **13 December 2026**. The dates are those of research records, not of the first archive commit or a journal publication. This is a chronological account of the full programme over that period, not a dump of every private working note. [Proof evidence](EVIDENCE.md) links to the mathematical documents accompanying the account.
 
 | Dates | Work carried out and what it established |
 | --- | --- |
@@ -30,3 +30,11 @@ rational bounds on the same carrier. The nearest second-derivative
 estimate in Kirk's Appendix A is for a different coupling path and
 observable. The interval for the current finite comparison does not
 separate either sign.
+
+On 13 December, the [reflected exterior test](notes/reflected-exterior.md)
+separated the information retained by removing one link from that retained
+by removing a reflected pair. The [microscopic Ward calculation](notes/microscopic-ward.md)
+then proved two parity cancellations and found the first nonzero coupling
+coefficient of the remaining marked insertion, including the linear-pin
+exception. This is a derivative at zero source, not an evaluation at
+finite clover time.
