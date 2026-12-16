@@ -8,7 +8,15 @@ The research follows two related questions: how to control renormalization and r
 - [Proof map](ROADMAP.md) lists the construction, reconstruction and spectral questions the programme tracks.
 - [Proof evidence](EVIDENCE.md) links to derivations, negative results and verification files, with the scope of each.
 
-This project is separate from [TECT](https://github.com/TECT-OpenPhysics/TECT). **The problem remains open.** This notebook does not establish continuum existence or a Yang–Mills mass gap.
+**The problem remains open.** This notebook does not establish continuum existence or a Yang–Mills mass gap.
+
+## Research scope and boundaries
+
+**Yang–Mills owns the independent continuum questions.** This programme does not assume TECT. It studies regulator removal, reconstruction and the physical spectral gap. Finite-regulator work belongs here when it serves an explicit continuum proof obligation; a fixed-spacing spectral threshold alone does not settle it.
+
+Related programmes: [TECT](https://github.com/TECT-OpenPhysics/TECT-Preview) (microscopic TECT derivations); [TECT Evidence](https://github.com/TECT-OpenPhysics/TECT-Evidence) (reproduction and observational discrimination); [TECT-YM](https://github.com/TECT-OpenPhysics/TECT-YM) (fixed-spacing Wilson results and the TECT–Wilson bridge).
+
+Keep the source theorem in its owning project. When reusing a result, cite the exact revision and state the conditions under which it applies. A cross-project link is not a proof of transfer.
 
 ## Reproduce two public checks
 
